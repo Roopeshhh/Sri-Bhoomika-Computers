@@ -1,0 +1,204 @@
+.home-svc__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.25rem;
+  align-items: center;
+}
+
+@media (min-width: 960px) {
+  .home-svc__grid {
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 3.25rem;
+  }
+}
+
+.home-svc__lead {
+  margin-top: 1rem;
+  margin-bottom: 1.75rem;
+}
+
+.home-svc__highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.home-svc__highlight-row {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1rem;
+  align-items: start;
+  padding: 0.95rem 1.1rem;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+}
+
+.home-svc__highlight-num {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--accent-blue);
+  background-color: var(--accent-blue-soft);
+  padding: 0.28rem 0.5rem;
+  border-radius: 3px;
+}
+
+.home-svc__highlight-title {
+  font-size: 1rem;
+  margin-bottom: 0.2rem;
+}
+
+.home-svc__highlight-desc {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-bottom: 0;
+}
+
+.home-svc__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+}
+
+/* Right Coverage Card */
+.home-svc__card {
+  background-color: #fffcf3;
+  border: 2px solid var(--bg-navy);
+  border-radius: var(--radius-md);
+  box-shadow: 6px 6px 0 var(--accent-blue);
+  overflow: hidden;
+}
+
+.home-svc__card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.85rem 1.25rem;
+  background-color: var(--bg-navy);
+  color: var(--text-inverse);
+}
+
+.home-svc__card-tag {
+  font-size: 0.74rem;
+  color: var(--accent-amber);
+  letter-spacing: 0.06em;
+}
+
+.home-svc__card-pill {
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.22rem 0.65rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--accent-amber);
+  color: var(--bg-navy);
+}
+
+.home-svc__radar {
+  padding: 2rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(
+    circle at 50% 50%,
+    rgba(245, 184, 0, 0.16),
+    rgba(17, 85, 204, 0.04) 70%
+  );
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.home-svc__ring {
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.home-svc__ring--outer {
+  width: 210px;
+  height: 210px;
+  border: 2px dashed var(--accent-blue);
+  background-color: rgba(17, 85, 204, 0.05);
+}
+
+.home-svc__ring-label {
+  position: absolute;
+  top: -11px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: var(--bg-navy);
+  color: var(--accent-amber);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.14rem 0.55rem;
+  border-radius: var(--radius-pill);
+}
+
+.home-svc__ring--mid {
+  width: 132px;
+  height: 132px;
+  border: 1.5px solid rgba(8, 27, 75, 0.22);
+  background-color: rgba(245, 184, 0, 0.16);
+}
+
+.home-svc__center-pin {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background-color: var(--bg-navy);
+  color: var(--accent-amber);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  box-shadow: 0 0 0 6px rgba(245, 184, 0, 0.28);
+}
+
+.home-svc__pin-wrench {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  color: #ffffff;
+}
+
+.home-svc__card-body {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.home-svc__loc-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  color: var(--text-primary);
+}
+
+.home-svc__loc-row svg {
+  color: var(--accent-blue);
+  flex-shrink: 0;
+  margin-top: 0.18rem;
+}
+
+.home-svc__loc-row strong,
+.home-svc__loc-row span {
+  display: block;
+}
+
+.home-svc__loc-row span {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+.home-svc__disclaimer {
+  padding: 0.8rem 0.95rem;
+  background-color: var(--accent-amber-soft);
+  border-left: 3px solid var(--accent-amber);
+  font-size: 0.86rem;
+  color: var(--text-primary);
+  border-radius: 2px;
+}

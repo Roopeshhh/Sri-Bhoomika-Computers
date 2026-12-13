@@ -1,0 +1,56 @@
+:root {
+  /* Palette — Warm Off-White, Deep Navy, Electric Blue, Amber */
+  --bg-canvas: #faf8f3;
+  --bg-surface: #f2efe7;
+  --bg-card: #ffffff;
+  --bg-navy: #081b4b;
+  --bg-navy-elevated: #0e2666;
+  --bg-navy-deep: #051235;
+
+  --text-primary: #081b4b;
+  --text-secondary: #33415c;
+  --text-muted: #5c6b89;
+  --text-inverse: #ffffff;
+  --text-inverse-muted: #c6d2eb;
+
+  --accent-blue: #1155cc;
+  --accent-blue-hover: #0d44a8;
+  --accent-blue-soft: rgba(17, 85, 204, 0.08);
+  --accent-amber: #f5b800;
+  --accent-amber-bright: #ffc926;
+  --accent-amber-ink: #081b4b;
+  --accent-amber-soft: rgba(245, 184, 0, 0.16);
+  --accent-whatsapp: #128c4b;
+  --accent-whatsapp-hover: #0e723d;
+
+  /* Borders & Hairlines */
+  --border-subtle: rgba(8, 27, 75, 0.12);
+  --border-strong: rgba(8, 27, 75, 0.28);
+  --border-blue: rgba(17, 85, 204, 0.28);
+  --border-inverse: rgba(255, 255, 255, 0.16);
+
+  /* Typography */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Spacing & Container */
+  --container-max: 1200px;
+  --gutter: clamp(1.125rem, 3vw, 2.5rem);
+  --section-py: clamp(3.75rem, 7vw, 6.25rem);
+
+  /* Radii & Shadows */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 2px 10px rgba(8, 27, 75, 0.05);
+  --shadow-offset: 4px 4px 0px #081b4b;
+  --shadow-offset-blue: 4px 4px 0px #1155cc;
+  --shadow-offset-amber: 4px 4px 0px #f5b800;
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --nav-height: 76px;
+}
